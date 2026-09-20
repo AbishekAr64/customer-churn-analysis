@@ -1,0 +1,23 @@
+,coef
+InternetService_Fiber optic,1.119
+PaymentMethod_Electronic check,0.399
+StreamingMovies_Yes,0.393
+StreamingTV_Yes,0.369
+PaperlessBilling_Yes,0.336
+MultipleLines_Yes,0.322
+SeniorCitizen_Yes,0.15
+PaymentMethod_Mailed check,0.082
+DeviceProtection_Yes,0.039
+gender_Male,0.038
+Partner_Yes,0.016
+PaymentMethod_Credit card (automatic),-0.005
+OnlineBackup_Yes,-0.068
+PhoneService_Yes,-0.234
+Dependents_Yes,-0.242
+MonthlyCharges,-0.263
+TechSupport_Yes,-0.275
+OnlineSecurity_Yes,-0.343
+Contract_One year,-0.721
+tenure,-0.76
+InternetService_No,-1.048
+Contract_Two year,-1.406

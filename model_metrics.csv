@@ -1,0 +1,3 @@
+,cv_auc_mean,cv_auc_std,test_auc,accuracy,churn_precision,churn_recall,churn_f1
+Logistic Regression,0.845,0.012,0.839,0.741,0.508,0.775,0.614
+Random Forest,0.845,0.01,0.843,0.763,0.54,0.727,0.62
