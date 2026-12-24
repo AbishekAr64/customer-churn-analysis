@@ -104,7 +104,7 @@ def make_charts(df, sql, model_info):
     fig.tight_layout(); fig.savefig(CHARTS / "01_churn_by_tenure.png"); plt.close(fig)
 
     # 2 contract
-    fig, ax = plt.subplots(figsize=(6, 4))
+    fig, ax = plt.subplots(figsize=(7, 4))
     c = sql["by_contract"]
     bar_rate(ax, c["Contract"], c["churn_rate_pct"], overall, "Month-to-month contracts churn ~15x more than 2-year")
     fig.tight_layout(); fig.savefig(CHARTS / "02_churn_by_contract.png"); plt.close(fig)

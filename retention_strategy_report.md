@@ -105,7 +105,7 @@ Logistic regression and random forest were trained on an 80/20 stratified split 
 | Model | 5-fold CV AUC | Test AUC | Churn recall | Churn precision |
 |---|---|---|---|---|
 | Logistic regression | 0.845 +/- 0.012 | 0.839 | 77.5% | 50.8% |
-| Random forest | 0.845 +/- 0.010 | 0.843 | 72.7% | 54.0% |
+| Random forest | 0.844 +/- 0.010 | 0.843 | 77.3% | 53.2% |
 
 Both models perform similarly, so the simpler, interpretable logistic regression is preferred. It catches roughly 3 in 4 churners, at the cost of about half of flagged customers being false alarms, which is acceptable for low-cost retention outreach.
 
