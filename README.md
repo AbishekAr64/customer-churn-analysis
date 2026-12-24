@@ -2,6 +2,8 @@
 
 End-to-end churn analysis of the IBM Telco Customer Churn dataset (7,043 customers).
 
+**[Try the live app](https://abishek-churn-risk.streamlit.app)**: enter a customer's details and see their chance of leaving.
+
 - **Clean:** pandas (type fixes, missing values, category cleanup, feature engineering)
 - **Segment:** SQL queries (SQLite) by tenure, plan, contract, usage (add-on services), billing and payment
 - **Visualize:** 7 Matplotlib charts in `outputs/charts/`
@@ -13,8 +15,9 @@ End-to-end churn analysis of the IBM Telco Customer Churn dataset (7,043 custome
 pip install -r requirements.txt
 python churn_analysis.py
 ```
+
 ## Churn risk app
-Enter a customer's details and see their estimated chance of leaving, the main reasons, and which changes are linked to lower risk.
+Enter a customer's details and see their estimated chance of leaving, the main reasons, and which changes are linked to lower risk. Use it [online](https://abishek-churn-risk.streamlit.app) or run it yourself:
 ```bash
 streamlit run app.py
 ```
